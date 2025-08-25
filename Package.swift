@@ -18,12 +18,12 @@ let package = Package(
         .package(
             name: "AlCore",
             url: "https://github.com/Alviere/alviere-core-ios.git",
-            .exact("0.9.28")
+            .exact("0.9.29")
         ),
         .package(
             name: "AlCamera",
             url: "https://github.com/Alviere/alviere-camera-ios.git",
-            .exact("1.3.0")
+            .exact("1.4.0")
         )
     ],
     targets: [
@@ -38,8 +38,8 @@ let package = Package(
          ),
         .binaryTarget(
             name: "AccountsSDK",
-            url: "https://github.com/Alviere/alviere-accounts-ios/releases/download/0.9.28/AccountsSDK.xcframework.zip",
-            checksum: "5df38fa69911dc79494bdea3fdaaafd40a9da96c2cda602aa30cf8d336d631bc"
+            url: "https://github.com/Alviere/alviere-accounts-ios/releases/download/0.9.29/AccountsSDK.xcframework.zip",
+            checksum: "43aa5208b30c649dca418decffa9e38f9786fc6aeb4ebb096491c6a3bf82109e"
         )
     ]
 )
