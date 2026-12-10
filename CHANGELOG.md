@@ -5,6 +5,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [0.9.33] 2026-12-10
+
+### Added
+- Added email address, phone number, citizenship and residency countries, and US person flag to stakeholders, and CONTROL_PERSON, DIRECTOR and ADMINISTRATOR stakeholder types.
+
+### Changed
+- Made business_type and ein optional on business accounts, and add GENERAL_PARTNERSHIP, NON_PROFIT_CORPORATION and GOVERNMENT_ENTITY business types.
+- Moved country_of_issuance from the documents to the dossier.
+- Alcore integration update.
+- Update camera dependency (Mitek MiSnap 5.12.0).
+- Update minimum supported version to iOS 15.0.
+
+
 ## [0.9.32] 2026-07-22
 
 ### Added

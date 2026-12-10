@@ -5,7 +5,7 @@ let package = Package(
     name: "AccountsSDK",
     defaultLocalization: "en",
     platforms: [
-        .iOS(.v13)
+        .iOS(.v15)
     ],
     products: [
         .library(
@@ -18,12 +18,12 @@ let package = Package(
         .package(
             name: "AlCore",
             url: "https://github.com/Alviere/alviere-core-ios.git",
-            .exact("0.9.32")
+            .exact("0.9.33")
         ),
         .package(
             name: "AlCamera",
             url: "https://github.com/Alviere/alviere-camera-ios.git",
-            .exact("1.6.0")
+            .exact("1.7.0")
         )
     ],
     targets: [
@@ -38,8 +38,8 @@ let package = Package(
          ),
         .binaryTarget(
             name: "AccountsSDK",
-            url: "https://github.com/Alviere/alviere-accounts-ios/releases/download/0.9.32/AccountsSDK.xcframework.zip",
-            checksum: "ab4c6f64807a9cbe2ef8654bea8c53e5689d31f94cb4f1de1183f349cdc95568"
+            url: "https://github.com/Alviere/alviere-accounts-ios/releases/download/0.9.33/AccountsSDK.xcframework.zip",
+            checksum: "64e22025602d08046907f453d58ac05f6e061c359e7b7ca2db4cb1f4e4a072c4"
         )
     ]
 )
